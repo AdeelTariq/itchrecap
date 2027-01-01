@@ -348,6 +348,8 @@ function stylePanel(s) {
     h('div.group', {}, themes),
     h('div.group', {}, h('div.label', {}, h('h3', {}, 'Colours'), lock(s, 'palette', 'Colours')), palette),
     h('div.group', {}, h('div.label', {}, h('h3', {}, 'Fonts'), lock(s, 'fonts', 'Fonts')), fonts),
+    h('div.group', {}, h('label.check', { 'data-tip': 'The jam jar on covers, and the jam name and rank beside it on spotlights' },
+      h('input', { type: 'checkbox', checked: style.jamIcon, 'data-k': 'jam-icon', onchange: (e) => commit((d) => { d.style.jamIcon = e.target.checked; }) }), 'Show jam icon on jam games')),
     h('div.group', {}, h('div.label', {}, h('h3', {}, 'Background'), lock(s, 'bg', 'Background')),
       h('div.swatches', { role: 'group', 'aria-label': 'Background' }, Object.entries(BACKGROUNDS).map(([key, b]) => bgSwatch(s, key, b.name, style.bg === key, () => setStyle((x) => { x.bg = key; }), 'bg-'))),
       sliders),

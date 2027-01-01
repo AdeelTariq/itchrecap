@@ -86,7 +86,7 @@ export class Scene {
         ctx.restore();
       },
     });
-    if (badge) this.jamCorner(project, x, y, w);
+    if (badge && this.state.style.jamIcon) this.jamCorner(project, x, y, w);
   }
 
   /** Round jam jar on the corner of a cover. */

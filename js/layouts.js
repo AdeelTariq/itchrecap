@@ -277,7 +277,7 @@ const LAYOUTS = {
       ctx.fill();
     });
     sc.cover(p, cx, cy, cw, ch, { radius: 10, shadow: 0.4 });
-    if (jam) jamBadge(sc, p, cx + 22, cy + ch - 26, roomW - 60);
+    if (jam && s.style.jamIcon) jamBadge(sc, p, cx + 22, cy + ch - 26, roomW - 60);
 
     const x = wide ? b.r - tw : b.x;
     let y = wide ? b.y + (b.h - textH) / 2 : b.b - textH;

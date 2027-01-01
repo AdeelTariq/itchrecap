@@ -17,7 +17,7 @@ export const blankJam = () => ({ name: '', url: '', rank: '', category: '' });
 export const defaultYear = () => new Date().getUTCFullYear() - 1;
 
 export function blankState() {
-  const style = { theme: 'arcade', locks: {} };
+  const style = { theme: 'arcade', locks: {}, jamIcon: true };
   for (const k of STYLE_KEYS) style[k] = structuredClone(THEMES.arcade[k]);
   const s = {
     v: 1, username: '', name: '', link: '', avatar: null, year: defaultYear(), basis: 'published',
